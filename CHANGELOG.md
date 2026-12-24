@@ -4,6 +4,8 @@ Crab Arc follows [semantic versioning](https://semver.org). Before 1.0, a minor 
 
 ## Unreleased
 
+## 0.3.1 — 2026-12-24
+
 - **In a single executable:** templates compile in an application packed into one file with PHP inside, where there is no `php` to check them with; every page failed there with a 500. Their syntax is still checked.
 
 ## 0.3.0 — 2026-11-13
