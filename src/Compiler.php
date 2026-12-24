@@ -219,6 +219,10 @@ final class Compiler
         } catch (\ParseError $error) {
             throw ArcException::runtime($file, self::sourceLine($code, $error->getLine()), $error);
         }
+        if (PHP_SAPI === 'micro') {
+            // Packed into one executable, there is no PHP CLI to ask. The syntax was checked above.
+            return;
+        }
         if (!function_exists('proc_open')) {
             throw ArcException::at($file, 1, 'PHP compilation validation requires proc_open and the PHP CLI');
         }
